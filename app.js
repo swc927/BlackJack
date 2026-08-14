@@ -511,7 +511,9 @@ const observer = new MutationObserver(() => {
     newRoundBtn.disabled = false;
   }
 });
-observer.observe(document.body, { subtree: true, childList: true });
+if (document.body) {
+  observer.observe(document.body, { subtree: true, childList: true });
+}
 
 function init() {
   loadState();
