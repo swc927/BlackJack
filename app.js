@@ -478,7 +478,7 @@ function newRound() {
 
 function adjustBet(delta) {
   const v = Math.max(10, Math.floor(Number(betInput.value || 10) + delta));
-  betInput.value = v;
+  betInput.value = Math.min(v, Math.max(10, Math.floor(balance)));
 }
 
 topUpBtn.addEventListener("click", () => {
@@ -491,7 +491,7 @@ betPlus.addEventListener("click", () => adjustBet(10));
 betMinus.addEventListener("click", () => adjustBet(-10));
 betInput.addEventListener("change", () => {
   let v = Math.max(10, Math.floor(Number(betInput.value) || 10));
-  betInput.value = v;
+  betInput.value = Math.min(v, Math.max(10, Math.floor(balance)));
 });
 
 dealBtn.addEventListener("click", startRound);

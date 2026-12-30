@@ -12,3 +12,7 @@ A glow styled blackjack game with sound effects and card flip animations.
 ## Notes
 - Audio paths are set to flip.wav, chip.wav, win.wav in the project root.
 - If you host on a server, ensure these files are served with correct MIME types.
+
+## Tool update
+
+Keep bet step controls within the available virtual chip balance.
